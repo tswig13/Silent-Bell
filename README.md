@@ -8,6 +8,8 @@ A dark side-scrolling platformer RPG that plays in the browser, upright or sidew
 
 The same world told another way, as an isometric action RPG: generated floors, loot, skills and eight bosses. It is a separate game with its own save.
 
+The old well in the village starts the long fall, a roguelite mode: 12 floors on one life with a fresh hero, a boon on every floor, a choice of three ways after each boss, and echoes to spend on lasting upgrades. The campaign hero is kept safe while a run is going.
+
 **Play:** https://tswig13.github.io/Silent-Bell/underbell/
 
 ## Install on a phone
